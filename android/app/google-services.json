@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "373457286061",
+    "project_id": "doyel-live-c9727",
+    "storage_bucket": "doyel-live-c9727.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:373457286061:android:a210d8cfc379059891e724",
+        "android_client_info": {
+          "package_name": "com.example.doyel_live"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "373457286061-2ct6j7vkgf40kko2cs1vv1urh061hb7v.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.doyel_live",
+            "certificate_hash": "a8f7aa7cd19a4b0721023fd3e61c27f1a770e2c2"
+          }
+        },
+        {
+          "client_id": "373457286061-r703o8epk9b46d0a8f4qcdtte9a1d8pb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsRF3ASVrOuYAMMY39r0Znoum0Vt-Ji5s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "373457286061-r703o8epk9b46d0a8f4qcdtte9a1d8pb.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "373457286061-4cide0aek5a2dbtq2v3qnglvnhuo5mq1.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.taksoft.doyelLive"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
